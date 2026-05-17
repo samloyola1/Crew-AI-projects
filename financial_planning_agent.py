@@ -27,7 +27,7 @@ from crewai import Agent, Task, Crew
 from google.colab import userdata
 import os
 
-MISTRAL_API_KEY = "DnBPKY1SNvVuPWSqT6W9IcKHXYsTL41E"
+MISTRAL_API_KEY = "API KEY"
 os.environ["MISTRAL_API_KEY"] = MISTRAL_API_KEY # Set API key as environment variable
 
 # Define the Mistral LLM configuration for CrewAI using LiteLLM
